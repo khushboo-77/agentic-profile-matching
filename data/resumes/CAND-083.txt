@@ -1,0 +1,21 @@
+Candidate ID: CAND-083
+Name: Yash Patel
+Target Role: Backend Engineer
+Total Experience: 2 years
+Email: yash.patel83@example.com
+
+SUMMARY
+Experienced Backend Engineer (2 years) specializing in healthtech, with a track record of leading features from design through to production.
+
+SKILLS
+SQL, Jenkins, REST APIs, Hibernate, Spring Boot, MySQL, Java, AWS, Kafka, Git, Kubernetes
+
+EXPERIENCE
+- Backend Engineer at ZenithSoft (2.0 years)
+  Built and maintained features using Spring Boot, Jenkins, Java; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in CSE, IIT Delhi
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

@@ -1,0 +1,21 @@
+Candidate ID: CAND-071
+Name: Varun Reddy
+Target Role: Backend Engineer
+Total Experience: 2 years
+Email: varun.reddy71@example.com
+
+SUMMARY
+Backend Engineer with 2 years of experience building healthtech applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+REST APIs, Java, Kubernetes, SQL, Microservices, Spring Boot, PostgreSQL, MySQL, Jenkins, AWS, Kafka, Git
+
+EXPERIENCE
+- Backend Engineer at Pinnacle Softech (2.0 years)
+  Built and maintained features using REST APIs, Kafka, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Software Engineering, Manipal Institute of Technology
+
+CERTIFICATIONS
+None

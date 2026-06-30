@@ -1,0 +1,27 @@
+Candidate ID: CAND-036
+Name: Laura Brown
+Target Role: Full Stack Engineer
+Total Experience: 10 years
+Email: laura.brown36@example.com
+
+SUMMARY
+Full Stack Engineer with 10 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+AWS, PyTest, PostgreSQL, REST APIs, Python, Django, CI/CD, React, Git, Flask, Celery
+
+EXPERIENCE
+- Full Stack Engineer at Orbit Labs (3.0 years)
+  Built and maintained features using REST APIs, PyTest, React; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Riverbed Tech (3.0 years)
+  Built and maintained features using PyTest, REST APIs, AWS; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Riverbed Tech (2.0 years)
+  Built and maintained features using AWS, Django, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Bluepeak Systems (2.0 years)
+  Built and maintained features using PostgreSQL, Flask, REST APIs; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Information Technology, BITS Pilani
+
+CERTIFICATIONS
+None

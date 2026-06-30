@@ -1,0 +1,25 @@
+Candidate ID: CAND-017
+Name: John Joshi
+Target Role: Backend Engineer
+Total Experience: 7 years
+Email: john.joshi17@example.com
+
+SUMMARY
+Experienced Backend Engineer (7 years) specializing in B2B platform, with a track record of leading features from design through to production.
+
+SKILLS
+FastAPI, Python, REST APIs, SQL, Flask, Docker, AWS, Django, Kubernetes, PostgreSQL, PyTest, Git
+
+EXPERIENCE
+- Backend Engineer at CloudCart Inc (3.0 years)
+  Built and maintained features using FastAPI, SQL, AWS; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Skyline Apps (2.0 years)
+  Built and maintained features using AWS, PostgreSQL, FastAPI; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Crestline Labs (2.0 years)
+  Built and maintained features using PostgreSQL, AWS, Django; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay
+
+CERTIFICATIONS
+None

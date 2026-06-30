@@ -1,0 +1,21 @@
+Candidate ID: CAND-093
+Name: Anjali Brown
+Target Role: Mobile Engineer
+Total Experience: 2 years
+Email: anjali.brown93@example.com
+
+SUMMARY
+Mobile Engineer with 2 years of experience building SaaS applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Android, TypeScript, Firebase, Git, Swift, iOS, React Native, JavaScript
+
+EXPERIENCE
+- Mobile Engineer at Vertex Software (2.0 years)
+  Built and maintained features using Android, Swift, iOS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

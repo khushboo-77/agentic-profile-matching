@@ -1,0 +1,27 @@
+Candidate ID: CAND-091
+Name: Shreya Pillai
+Target Role: Backend Engineer
+Total Experience: 10 years
+Email: shreya.pillai91@example.com
+
+SUMMARY
+Backend Engineer with 10 years of experience building e-commerce applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Java, REST APIs, Git, Docker, MySQL, SQL, AWS, PostgreSQL, Spring Boot, JUnit
+
+EXPERIENCE
+- Backend Engineer at Skyline Apps (3.0 years)
+  Built and maintained features using REST APIs, PostgreSQL, Java; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Vertex Software (2.0 years)
+  Built and maintained features using REST APIs, Git, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Apex Digital Co (2.0 years)
+  Built and maintained features using PostgreSQL, Java, AWS; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Skyline Apps (3.0 years)
+  Built and maintained features using Docker, Git, MySQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

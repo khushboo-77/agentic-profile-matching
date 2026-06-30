@@ -1,0 +1,25 @@
+Candidate ID: CAND-013
+Name: Devansh Anderson
+Target Role: Backend Engineer
+Total Experience: 6 years
+Email: devansh.anderson13@example.com
+
+SUMMARY
+Backend Engineer with 6 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Git, Docker, AWS, REST APIs, SQL, PostgreSQL, Django, FastAPI, Python
+
+EXPERIENCE
+- Backend Engineer at Northwind Digital (2.0 years)
+  Built and maintained features using Python, Django, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Pinnacle Softech (2.0 years)
+  Built and maintained features using Python, PostgreSQL, Git; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using Docker, SQL, Python; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Software Engineering, Manipal Institute of Technology
+
+CERTIFICATIONS
+None

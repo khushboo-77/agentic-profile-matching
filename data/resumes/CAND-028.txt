@@ -1,0 +1,23 @@
+Candidate ID: CAND-028
+Name: Nisha Smith
+Target Role: Backend Engineer
+Total Experience: 4 years
+Email: nisha.smith28@example.com
+
+SUMMARY
+Experienced Backend Engineer (4 years) specializing in e-commerce, with a track record of leading features from design through to production.
+
+SKILLS
+Spring Boot, REST APIs, Kafka, Java, Kubernetes, Docker, SQL, Git
+
+EXPERIENCE
+- Backend Engineer at Helix Innovations (2.0 years)
+  Built and maintained features using REST APIs, Git, Spring Boot; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Crestline Labs (2.0 years)
+  Built and maintained features using Git, Spring Boot, Docker; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

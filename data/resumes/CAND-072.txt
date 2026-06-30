@@ -1,0 +1,21 @@
+Candidate ID: CAND-072
+Name: Priya Kapoor
+Target Role: DevOps Engineer
+Total Experience: 3 years
+Email: priya.kapoor72@example.com
+
+SUMMARY
+DevOps Engineer with 3 years of experience building healthtech applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Kubernetes, Terraform, GCP, CI/CD, Prometheus, Jenkins, Docker, AWS
+
+EXPERIENCE
+- DevOps Engineer at Crestline Labs (3.0 years)
+  Built and maintained features using GCP, Prometheus, AWS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Computer Science, Delhi University
+
+CERTIFICATIONS
+None

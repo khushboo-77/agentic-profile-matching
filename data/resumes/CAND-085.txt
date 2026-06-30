@@ -1,0 +1,23 @@
+Candidate ID: CAND-085
+Name: Shreya Bose
+Target Role: Full Stack Engineer
+Total Experience: 4 years
+Email: shreya.bose85@example.com
+
+SUMMARY
+Full Stack Engineer with 4 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Redux, AWS, React, REST APIs, CI/CD, GraphQL, PostgreSQL, JavaScript, TypeScript, Node.js, Jest, Git
+
+EXPERIENCE
+- Full Stack Engineer at Orbit Labs (2.0 years)
+  Built and maintained features using AWS, CI/CD, Redux; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at ZenithSoft (2.0 years)
+  Built and maintained features using Git, AWS, Redux; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

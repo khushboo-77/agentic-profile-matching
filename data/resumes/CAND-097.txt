@@ -1,0 +1,27 @@
+Candidate ID: CAND-097
+Name: Rahul Menon
+Target Role: Backend Engineer
+Total Experience: 10 years
+Email: rahul.menon97@example.com
+
+SUMMARY
+Backend Engineer with 10 years of experience building fintech applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+SQL, MySQL, Kafka, PostgreSQL, Hibernate, Microservices, REST APIs, Spring Boot, Git, Kubernetes, Jenkins, Java
+
+EXPERIENCE
+- Backend Engineer at Bluepeak Systems (2.0 years)
+  Built and maintained features using PostgreSQL, Git, SQL; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Ironwood Systems (3.0 years)
+  Built and maintained features using SQL, Java, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Quantum Byte (2.0 years)
+  Built and maintained features using SQL, Spring Boot, Microservices; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Pinnacle Softech (3.0 years)
+  Built and maintained features using REST APIs, Kafka, Jenkins; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay
+
+CERTIFICATIONS
+None

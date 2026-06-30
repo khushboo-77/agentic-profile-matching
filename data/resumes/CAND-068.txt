@@ -1,0 +1,21 @@
+Candidate ID: CAND-068
+Name: Ananya Johnson
+Target Role: Backend Engineer
+Total Experience: 2 years
+Email: ananya.johnson68@example.com
+
+SUMMARY
+Experienced Backend Engineer (2 years) specializing in marketplace, with a track record of leading features from design through to production.
+
+SKILLS
+Java, REST APIs, PostgreSQL, AWS, Kubernetes, Microservices, Spring Boot, SQL, Kafka, Git
+
+EXPERIENCE
+- Backend Engineer at Lumen Software (2.0 years)
+  Built and maintained features using Kafka, AWS, Git; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Software Engineering, Manipal Institute of Technology
+
+CERTIFICATIONS
+None

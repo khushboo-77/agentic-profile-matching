@@ -1,0 +1,35 @@
+Senior Full Stack Engineer (React + Node.js)
+Company: NimbusCart Technologies
+Location: Bengaluru, India (Hybrid)
+Experience: 3-7 years
+
+About the Role
+NimbusCart is building a next-generation e-commerce platform used by over 2 million shoppers
+monthly. We're looking for a Senior Full Stack Engineer to own features end-to-end across our
+React front end and Node.js/Python services, working closely with product and design.
+
+Must-Have Requirements
+- 3+ years of professional experience building production web applications
+- Strong hands-on experience with React (hooks, state management, component architecture)
+- Solid backend experience with Node.js or Python (REST API design)
+- Experience with relational databases (PostgreSQL or MySQL) and writing efficient SQL
+- Comfortable working with Git, code review, and CI/CD pipelines
+- Strong written and verbal communication skills
+
+Nice-to-Have
+- Experience with TypeScript
+- Exposure to AWS (EC2, S3, Lambda) or other cloud platforms
+- Experience with Docker and container orchestration (Kubernetes)
+- Familiarity with GraphQL
+- Experience with automated testing (Jest, Cypress, PyTest)
+- Prior experience in e-commerce or high-traffic consumer applications
+- Experience mentoring junior engineers
+
+Responsibilities
+- Design and build new customer-facing features in React
+- Build and maintain backend services and APIs
+- Participate in architecture discussions and code reviews
+- Collaborate with product, design, and QA to ship reliably
+- Mentor junior engineers and contribute to engineering best practices
+
+Compensation: Competitive, based on experience (target band: 22-32 LPA)

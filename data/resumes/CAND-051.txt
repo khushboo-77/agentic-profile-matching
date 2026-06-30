@@ -1,0 +1,21 @@
+Candidate ID: CAND-051
+Name: Siddharth Chatterjee
+Target Role: Backend Engineer
+Total Experience: 0 years
+Email: siddharth.chatterjee51@example.com
+
+SUMMARY
+Backend Engineer with 0 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+SQL, REST APIs, Jenkins, Microservices, Kafka, Git, Java, Docker, AWS, Spring Boot
+
+EXPERIENCE
+- Backend Engineer at Bluepeak Systems (0.5 years)
+  Built and maintained features using Kafka, SQL, Git; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Information Technology, BITS Pilani
+
+CERTIFICATIONS
+None

@@ -1,0 +1,27 @@
+Candidate ID: CAND-018
+Name: Akash Moore
+Target Role: Full Stack Engineer
+Total Experience: 9 years
+Email: akash.moore18@example.com
+
+SUMMARY
+Results-driven Full Stack Engineer with 9 years of professional experience delivering scalable consumer social systems for high-growth product teams.
+
+SKILLS
+PostgreSQL, Redis, Git, Python, REST APIs, Celery, Django, Flask, React, AWS, MySQL
+
+EXPERIENCE
+- Full Stack Engineer at Crestline Labs (3.0 years)
+  Built and maintained features using Flask, Git, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Coral Systems (1.0 years)
+  Built and maintained features using REST APIs, Django, Celery; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at TechNova Solutions (3.0 years)
+  Built and maintained features using Python, Flask, Celery; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using Celery, Django, REST APIs; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Computer Engineering, Pune University
+
+CERTIFICATIONS
+AWS Certified Solutions Architect – Associate

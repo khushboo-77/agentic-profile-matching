@@ -1,0 +1,23 @@
+Candidate ID: CAND-081
+Name: Priya Iyer
+Target Role: Full Stack Engineer
+Total Experience: 4 years
+Email: priya.iyer81@example.com
+
+SUMMARY
+Results-driven Full Stack Engineer with 4 years of professional experience delivering scalable SaaS systems for high-growth product teams.
+
+SKILLS
+Python, CI/CD, GraphQL, Git, REST APIs, Django, React, MySQL
+
+EXPERIENCE
+- Full Stack Engineer at Quantum Byte (2.0 years)
+  Built and maintained features using REST APIs, GraphQL, React; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Coral Systems (2.0 years)
+  Built and maintained features using MySQL, CI/CD, Python; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

@@ -1,0 +1,27 @@
+Candidate ID: CAND-088
+Name: Trisha Verma
+Target Role: DevOps Engineer
+Total Experience: 9 years
+Email: trisha.verma88@example.com
+
+SUMMARY
+DevOps Engineer with 9 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+AWS, Docker, Kubernetes, GCP, CI/CD, Ansible, Terraform, Python
+
+EXPERIENCE
+- DevOps Engineer at ZenithSoft (2.0 years)
+  Built and maintained features using GCP, CI/CD, Kubernetes; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using Kubernetes, Terraform, GCP; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Stratus Works (2.0 years)
+  Built and maintained features using Python, CI/CD, Terraform; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Helix Innovations (3.0 years)
+  Built and maintained features using Docker, CI/CD, AWS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+None

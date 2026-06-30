@@ -1,0 +1,27 @@
+Candidate ID: CAND-050
+Name: Jane Patel
+Target Role: Backend Engineer
+Total Experience: 8 years
+Email: jane.patel50@example.com
+
+SUMMARY
+Backend Engineer with 8 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Celery, Django, AWS, Flask, Python, Git, SQL, PyTest, REST APIs
+
+EXPERIENCE
+- Backend Engineer at Vertex Software (2.0 years)
+  Built and maintained features using Django, Celery, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at BrightPath IT (2.0 years)
+  Built and maintained features using SQL, PyTest, Celery; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Orbit Labs (2.0 years)
+  Built and maintained features using Django, PyTest, Python; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Helix Innovations (2.0 years)
+  Built and maintained features using REST APIs, Celery, Git; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+MCA, Anna University
+
+CERTIFICATIONS
+None

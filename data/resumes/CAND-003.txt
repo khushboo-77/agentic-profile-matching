@@ -1,0 +1,21 @@
+Candidate ID: CAND-003
+Name: Karan Bose
+Target Role: DevOps Engineer
+Total Experience: 3 years
+Email: karan.bose3@example.com
+
+SUMMARY
+Results-driven DevOps Engineer with 3 years of professional experience delivering scalable e-commerce systems for high-growth product teams.
+
+SKILLS
+Grafana, AWS, Terraform, Ansible, Python, Azure, Linux, CI/CD, Kubernetes, Docker
+
+EXPERIENCE
+- DevOps Engineer at Skyline Apps (3.0 years)
+  Built and maintained features using Grafana, Azure, Linux; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

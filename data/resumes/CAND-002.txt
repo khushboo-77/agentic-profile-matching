@@ -1,0 +1,23 @@
+Candidate ID: CAND-002
+Name: Rahul Brown
+Target Role: Full Stack Engineer
+Total Experience: 4 years
+Email: rahul.brown2@example.com
+
+SUMMARY
+Full Stack Engineer with 4 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+REST APIs, MongoDB, React, PostgreSQL, Git, AWS, JavaScript, Redux, MySQL, Node.js
+
+EXPERIENCE
+- Full Stack Engineer at Coral Systems (2.0 years)
+  Built and maintained features using Node.js, AWS, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using MongoDB, REST APIs, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+None

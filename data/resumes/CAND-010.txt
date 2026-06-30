@@ -1,0 +1,25 @@
+Candidate ID: CAND-010
+Name: Sneha Chatterjee
+Target Role: Full Stack Engineer
+Total Experience: 6 years
+Email: sneha.chatterjee10@example.com
+
+SUMMARY
+Results-driven Full Stack Engineer with 6 years of professional experience delivering scalable fintech systems for high-growth product teams.
+
+SKILLS
+Node.js, MySQL, Next.js, REST APIs, Jest, React, Kubernetes, Express.js, CI/CD, JavaScript, AWS, Git
+
+EXPERIENCE
+- Full Stack Engineer at Northwind Digital (1.0 years)
+  Built and maintained features using React, Jest, Next.js; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Vertex Software (2.0 years)
+  Built and maintained features using Express.js, CI/CD, Jest; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Riverbed Tech (3.0 years)
+  Built and maintained features using JavaScript, AWS, CI/CD; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay
+
+CERTIFICATIONS
+None

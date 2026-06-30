@@ -1,0 +1,23 @@
+Candidate ID: CAND-005
+Name: James Gupta
+Target Role: Mobile Engineer
+Total Experience: 5 years
+Email: james.gupta5@example.com
+
+SUMMARY
+Results-driven Mobile Engineer with 5 years of professional experience delivering scalable logistics systems for high-growth product teams.
+
+SKILLS
+Android, Redux, Kotlin, React Native, Git, JavaScript, Swift, iOS
+
+EXPERIENCE
+- Mobile Engineer at Orbit Labs (2.0 years)
+  Built and maintained features using Android, Redux, Git; collaborated with cross-functional teams in an agile environment.
+- Mobile Engineer at Riverbed Tech (3.0 years)
+  Built and maintained features using Redux, Android, JavaScript; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in CSE, IIT Delhi
+
+CERTIFICATIONS
+None

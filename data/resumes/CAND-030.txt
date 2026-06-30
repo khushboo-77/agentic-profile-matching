@@ -1,0 +1,25 @@
+Candidate ID: CAND-030
+Name: Meera Khanna
+Target Role: Frontend Engineer
+Total Experience: 7 years
+Email: meera.khanna30@example.com
+
+SUMMARY
+Experienced Frontend Engineer (7 years) specializing in fintech, with a track record of leading features from design through to production.
+
+SKILLS
+JavaScript, Redux, HTML, Git, Figma, Next.js, Tailwind CSS, Webpack, React, Cypress, CSS
+
+EXPERIENCE
+- Frontend Engineer at Bluepeak Systems (2.0 years)
+  Built and maintained features using Redux, React, Webpack; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Ironwood Systems (2.0 years)
+  Built and maintained features using JavaScript, HTML, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Skyline Apps (3.0 years)
+  Built and maintained features using CSS, HTML, Redux; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in CSE, IIT Delhi
+
+CERTIFICATIONS
+None

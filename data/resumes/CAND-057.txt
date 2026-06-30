@@ -1,0 +1,21 @@
+Candidate ID: CAND-057
+Name: Isha Agarwal
+Target Role: DevOps Engineer
+Total Experience: 2 years
+Email: isha.agarwal57@example.com
+
+SUMMARY
+DevOps Engineer with 2 years of experience building logistics applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Ansible, CI/CD, GCP, Docker, Kubernetes, AWS, Grafana, Terraform, Python
+
+EXPERIENCE
+- DevOps Engineer at Vertex Software (2.0 years)
+  Built and maintained features using Python, GCP, Kubernetes; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Software Engineering, Manipal Institute of Technology
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

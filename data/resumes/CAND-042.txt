@@ -1,0 +1,23 @@
+Candidate ID: CAND-042
+Name: Michael Chatterjee
+Target Role: Full Stack Engineer
+Total Experience: 5 years
+Email: michael.chatterjee42@example.com
+
+SUMMARY
+Full Stack Engineer with 5 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+AWS, Redux, REST APIs, React, JavaScript, Docker, Jest, MySQL, Git, Node.js, Express.js
+
+EXPERIENCE
+- Full Stack Engineer at Bluepeak Systems (3.0 years)
+  Built and maintained features using React, REST APIs, JavaScript; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at TechNova Solutions (2.0 years)
+  Built and maintained features using JavaScript, Docker, Redux; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay
+
+CERTIFICATIONS
+None

@@ -1,0 +1,23 @@
+Candidate ID: CAND-043
+Name: Arjun Bose
+Target Role: Frontend Engineer
+Total Experience: 5 years
+Email: arjun.bose43@example.com
+
+SUMMARY
+Experienced Frontend Engineer (5 years) specializing in fintech, with a track record of leading features from design through to production.
+
+SKILLS
+Git, JavaScript, Figma, HTML, TypeScript, CSS, Next.js, Cypress, React
+
+EXPERIENCE
+- Frontend Engineer at Lumen Software (3.0 years)
+  Built and maintained features using Git, CSS, JavaScript; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Helix Innovations (2.0 years)
+  Built and maintained features using Cypress, CSS, Git; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Computer Engineering, Pune University
+
+CERTIFICATIONS
+None

@@ -1,0 +1,27 @@
+Candidate ID: CAND-027
+Name: James Johnson
+Target Role: Full Stack Engineer
+Total Experience: 8 years
+Email: james.johnson27@example.com
+
+SUMMARY
+Experienced Full Stack Engineer (8 years) specializing in e-commerce, with a track record of leading features from design through to production.
+
+SKILLS
+PostgreSQL, Kubernetes, Node.js, TypeScript, Jest, REST APIs, React, Next.js, MongoDB, GraphQL, JavaScript, Git
+
+EXPERIENCE
+- Full Stack Engineer at Quantum Byte (2.0 years)
+  Built and maintained features using Kubernetes, REST APIs, Jest; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Apex Digital Co (2.0 years)
+  Built and maintained features using REST APIs, Kubernetes, React; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Coral Systems (2.0 years)
+  Built and maintained features using MongoDB, PostgreSQL, Git; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Crestline Labs (2.0 years)
+  Built and maintained features using Next.js, React, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Computer Science, Delhi University
+
+CERTIFICATIONS
+None

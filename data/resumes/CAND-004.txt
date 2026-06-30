@@ -1,0 +1,27 @@
+Candidate ID: CAND-004
+Name: Nisha Bose
+Target Role: Full Stack Engineer
+Total Experience: 9 years
+Email: nisha.bose4@example.com
+
+SUMMARY
+Full Stack Engineer with 9 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Kubernetes, Tailwind CSS, React, REST APIs, PostgreSQL, Node.js, JavaScript, MySQL, Express.js, Jest, Git
+
+EXPERIENCE
+- Full Stack Engineer at Vertex Software (3.0 years)
+  Built and maintained features using Express.js, Kubernetes, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Lumen Software (2.0 years)
+  Built and maintained features using Git, Express.js, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Coral Systems (2.0 years)
+  Built and maintained features using Git, Node.js, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Coral Systems (2.0 years)
+  Built and maintained features using PostgreSQL, JavaScript, React; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in CSE, IIT Delhi
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

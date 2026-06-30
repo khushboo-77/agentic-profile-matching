@@ -1,0 +1,25 @@
+Candidate ID: CAND-100
+Name: Laura Iyer
+Target Role: Full Stack Engineer
+Total Experience: 6 years
+Email: laura.iyer100@example.com
+
+SUMMARY
+Full Stack Engineer with 6 years of experience building SaaS applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+React, Celery, Python, AWS, Django, PostgreSQL, TypeScript, PyTest, Flask, GraphQL, Git, REST APIs
+
+EXPERIENCE
+- Full Stack Engineer at Northwind Digital (2.0 years)
+  Built and maintained features using Python, PyTest, Git; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Ironwood Systems (1.0 years)
+  Built and maintained features using PostgreSQL, TypeScript, Celery; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Orbit Labs (3.0 years)
+  Built and maintained features using Flask, PostgreSQL, AWS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in CSE, IIT Delhi
+
+CERTIFICATIONS
+None

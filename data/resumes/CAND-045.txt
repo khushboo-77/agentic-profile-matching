@@ -1,0 +1,25 @@
+Candidate ID: CAND-045
+Name: Raj Smith
+Target Role: Frontend Engineer
+Total Experience: 6 years
+Email: raj.smith45@example.com
+
+SUMMARY
+Experienced Frontend Engineer (6 years) specializing in marketplace, with a track record of leading features from design through to production.
+
+SKILLS
+Figma, Redux, JavaScript, CSS, HTML, Next.js, TypeScript, Cypress, React, Tailwind CSS, Git, Webpack
+
+EXPERIENCE
+- Frontend Engineer at Helix Innovations (1.0 years)
+  Built and maintained features using Cypress, Tailwind CSS, React; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using Webpack, Figma, Cypress; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at BrightPath IT (3.0 years)
+  Built and maintained features using Tailwind CSS, Git, CSS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

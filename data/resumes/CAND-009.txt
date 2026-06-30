@@ -1,0 +1,23 @@
+Candidate ID: CAND-009
+Name: Ritika Singh
+Target Role: Full Stack Engineer
+Total Experience: 4 years
+Email: ritika.singh9@example.com
+
+SUMMARY
+Full Stack Engineer with 4 years of experience building SaaS applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Node.js, GraphQL, JavaScript, REST APIs, Git, CI/CD, Express.js, Kubernetes, Tailwind CSS, PostgreSQL, MySQL, React
+
+EXPERIENCE
+- Full Stack Engineer at Meridian Tech (1.0 years)
+  Built and maintained features using PostgreSQL, GraphQL, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at CloudCart Inc (3.0 years)
+  Built and maintained features using Express.js, GraphQL, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Computer Science, Delhi University
+
+CERTIFICATIONS
+None

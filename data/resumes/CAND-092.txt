@@ -1,0 +1,23 @@
+Candidate ID: CAND-092
+Name: Sneha Smith
+Target Role: DevOps Engineer
+Total Experience: 4 years
+Email: sneha.smith92@example.com
+
+SUMMARY
+DevOps Engineer with 4 years of experience building B2B platform applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Terraform, AWS, Jenkins, CI/CD, Docker, Kubernetes, Grafana, Python
+
+EXPERIENCE
+- DevOps Engineer at TechNova Solutions (2.0 years)
+  Built and maintained features using Jenkins, Docker, AWS; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Northwind Digital (2.0 years)
+  Built and maintained features using Python, Terraform, Grafana; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

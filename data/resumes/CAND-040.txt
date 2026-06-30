@@ -1,0 +1,27 @@
+Candidate ID: CAND-040
+Name: James Chatterjee
+Target Role: DevOps Engineer
+Total Experience: 9 years
+Email: james.chatterjee40@example.com
+
+SUMMARY
+Experienced DevOps Engineer (9 years) specializing in healthtech, with a track record of leading features from design through to production.
+
+SKILLS
+AWS, CI/CD, Kubernetes, Prometheus, Python, Azure, Terraform, Docker
+
+EXPERIENCE
+- DevOps Engineer at Orbit Labs (2.0 years)
+  Built and maintained features using AWS, Python, Azure; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Crestline Labs (2.0 years)
+  Built and maintained features using Python, AWS, CI/CD; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Pinnacle Softech (2.0 years)
+  Built and maintained features using Python, Azure, Kubernetes; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Ironwood Systems (3.0 years)
+  Built and maintained features using Azure, Kubernetes, AWS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

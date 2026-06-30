@@ -1,0 +1,21 @@
+Candidate ID: CAND-046
+Name: Ananya Pillai
+Target Role: Frontend Engineer
+Total Experience: 1 years
+Email: ananya.pillai46@example.com
+
+SUMMARY
+Frontend Engineer with 1 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+React, Git, JavaScript, CSS, Redux, Vue.js, Next.js, HTML, Figma, TypeScript
+
+EXPERIENCE
+- Frontend Engineer at BrightPath IT (1.0 years)
+  Built and maintained features using Git, Vue.js, TypeScript; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+MCA, Anna University
+
+CERTIFICATIONS
+None

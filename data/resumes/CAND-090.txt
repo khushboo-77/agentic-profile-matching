@@ -1,0 +1,21 @@
+Candidate ID: CAND-090
+Name: Siddharth Malhotra
+Target Role: Backend Engineer
+Total Experience: 3 years
+Email: siddharth.malhotra90@example.com
+
+SUMMARY
+Backend Engineer with 3 years of experience building B2B platform applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Java, Jenkins, Microservices, JUnit, Git, Spring Boot, PostgreSQL, Kafka, Kubernetes, MySQL, REST APIs, SQL
+
+EXPERIENCE
+- Backend Engineer at Coral Systems (3.0 years)
+  Built and maintained features using REST APIs, Jenkins, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+MCA, Anna University
+
+CERTIFICATIONS
+None

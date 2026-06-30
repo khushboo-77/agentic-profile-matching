@@ -1,0 +1,23 @@
+Candidate ID: CAND-099
+Name: Trisha Kapoor
+Target Role: Full Stack Engineer
+Total Experience: 4 years
+Email: trisha.kapoor99@example.com
+
+SUMMARY
+Full Stack Engineer with 4 years of experience building B2B platform applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Python, Git, PostgreSQL, AWS, TypeScript, Celery, Django, MySQL, Redis, CI/CD, REST APIs, React
+
+EXPERIENCE
+- Full Stack Engineer at Stratus Works (2.0 years)
+  Built and maintained features using PostgreSQL, TypeScript, Git; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Lumen Software (2.0 years)
+  Built and maintained features using Python, AWS, Redis; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Computer Engineering, Pune University
+
+CERTIFICATIONS
+None

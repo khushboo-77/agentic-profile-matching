@@ -1,0 +1,25 @@
+Candidate ID: CAND-047
+Name: Daniel Moore
+Target Role: Full Stack Engineer
+Total Experience: 6 years
+Email: daniel.moore47@example.com
+
+SUMMARY
+Experienced Full Stack Engineer (6 years) specializing in edtech, with a track record of leading features from design through to production.
+
+SKILLS
+REST APIs, MySQL, PostgreSQL, React, PyTest, AWS, Flask, GraphQL, Git, Python, Redis, Django
+
+EXPERIENCE
+- Full Stack Engineer at TechNova Solutions (2.0 years)
+  Built and maintained features using React, Django, PostgreSQL; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Quantum Byte (2.0 years)
+  Built and maintained features using PostgreSQL, MySQL, PyTest; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Northwind Digital (2.0 years)
+  Built and maintained features using MySQL, Git, Redis; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+MCA, Anna University
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

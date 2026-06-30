@@ -1,0 +1,21 @@
+Candidate ID: CAND-006
+Name: Aman Taylor
+Target Role: Mobile Engineer
+Total Experience: 2 years
+Email: aman.taylor6@example.com
+
+SUMMARY
+Results-driven Mobile Engineer with 2 years of professional experience delivering scalable healthtech systems for high-growth product teams.
+
+SKILLS
+React Native, JavaScript, TypeScript, Redux, iOS, Kotlin, REST APIs, Swift, Git, Android, Firebase
+
+EXPERIENCE
+- Mobile Engineer at Orbit Labs (2.0 years)
+  Built and maintained features using JavaScript, Kotlin, React Native; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Software Engineering, Manipal Institute of Technology
+
+CERTIFICATIONS
+None

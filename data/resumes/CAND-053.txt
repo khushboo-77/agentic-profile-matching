@@ -1,0 +1,27 @@
+Candidate ID: CAND-053
+Name: Akash Patel
+Target Role: Backend Engineer
+Total Experience: 12 years
+Email: akash.patel53@example.com
+
+SUMMARY
+Backend Engineer with 12 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+AWS, Docker, SQL, Flask, PyTest, Python, Redis, Git, REST APIs, Celery, Django
+
+EXPERIENCE
+- Backend Engineer at BrightPath IT (2.0 years)
+  Built and maintained features using Celery, Redis, PyTest; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Quantum Byte (4.0 years)
+  Built and maintained features using Django, AWS, Docker; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Riverbed Tech (3.0 years)
+  Built and maintained features using Django, Redis, Python; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at ZenithSoft (3.0 years)
+  Built and maintained features using REST APIs, SQL, AWS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

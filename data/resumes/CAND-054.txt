@@ -1,0 +1,21 @@
+Candidate ID: CAND-054
+Name: Gaurav Verma
+Target Role: Backend Engineer
+Total Experience: 2 years
+Email: gaurav.verma54@example.com
+
+SUMMARY
+Backend Engineer with 2 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+JUnit, Kubernetes, Spring Boot, Git, Microservices, SQL, AWS, REST APIs, Java
+
+EXPERIENCE
+- Backend Engineer at Ironwood Systems (2.0 years)
+  Built and maintained features using AWS, SQL, REST APIs; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+AWS Certified Solutions Architect – Associate

@@ -1,0 +1,27 @@
+Candidate ID: CAND-020
+Name: Sarah Reddy
+Target Role: Mobile Engineer
+Total Experience: 8 years
+Email: sarah.reddy20@example.com
+
+SUMMARY
+Mobile Engineer with 8 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+iOS, Android, Git, REST APIs, React Native, JavaScript, Kotlin, Swift, TypeScript
+
+EXPERIENCE
+- Mobile Engineer at BrightPath IT (2.0 years)
+  Built and maintained features using Android, JavaScript, iOS; collaborated with cross-functional teams in an agile environment.
+- Mobile Engineer at Ironwood Systems (2.0 years)
+  Built and maintained features using Kotlin, Swift, iOS; collaborated with cross-functional teams in an agile environment.
+- Mobile Engineer at Riverbed Tech (2.0 years)
+  Built and maintained features using Kotlin, JavaScript, Swift; collaborated with cross-functional teams in an agile environment.
+- Mobile Engineer at Crestline Labs (2.0 years)
+  Built and maintained features using Swift, Git, REST APIs; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

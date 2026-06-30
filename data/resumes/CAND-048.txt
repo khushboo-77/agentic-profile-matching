@@ -1,0 +1,25 @@
+Candidate ID: CAND-048
+Name: Trisha Nair
+Target Role: DevOps Engineer
+Total Experience: 6 years
+Email: trisha.nair48@example.com
+
+SUMMARY
+Results-driven DevOps Engineer with 6 years of professional experience delivering scalable B2B platform systems for high-growth product teams.
+
+SKILLS
+Azure, Terraform, Python, Docker, Grafana, CI/CD, AWS, Linux, Kubernetes
+
+EXPERIENCE
+- DevOps Engineer at ZenithSoft (2.0 years)
+  Built and maintained features using CI/CD, Linux, Docker; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Stratus Works (2.0 years)
+  Built and maintained features using Grafana, AWS, Kubernetes; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Helix Innovations (2.0 years)
+  Built and maintained features using Kubernetes, AWS, Terraform; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Computer Science, Delhi University
+
+CERTIFICATIONS
+None

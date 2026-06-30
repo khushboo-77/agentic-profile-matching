@@ -1,0 +1,25 @@
+Candidate ID: CAND-096
+Name: Devansh Chatterjee
+Target Role: Frontend Engineer
+Total Experience: 7 years
+Email: devansh.chatterjee96@example.com
+
+SUMMARY
+Results-driven Frontend Engineer with 7 years of professional experience delivering scalable e-commerce systems for high-growth product teams.
+
+SKILLS
+Vue.js, CSS, Figma, Webpack, Git, React, HTML, JavaScript
+
+EXPERIENCE
+- Frontend Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using CSS, Webpack, Vue.js; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Lumen Software (2.0 years)
+  Built and maintained features using JavaScript, Git, HTML; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Stratus Works (3.0 years)
+  Built and maintained features using Vue.js, Figma, React; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

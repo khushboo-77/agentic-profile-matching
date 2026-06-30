@@ -1,0 +1,27 @@
+Candidate ID: CAND-037
+Name: Lakshmi Mehta
+Target Role: Frontend Engineer
+Total Experience: 8 years
+Email: lakshmi.mehta37@example.com
+
+SUMMARY
+Frontend Engineer with 8 years of experience building edtech applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Tailwind CSS, CSS, Jest, HTML, Cypress, JavaScript, Vue.js, Git, React
+
+EXPERIENCE
+- Frontend Engineer at TechNova Solutions (2.0 years)
+  Built and maintained features using Jest, Cypress, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Riverbed Tech (1.0 years)
+  Built and maintained features using Jest, Vue.js, Cypress; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Stratus Works (3.0 years)
+  Built and maintained features using CSS, React, HTML; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Ironwood Systems (2.0 years)
+  Built and maintained features using Git, JavaScript, Cypress; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Software Engineering, Manipal Institute of Technology
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

@@ -1,0 +1,23 @@
+Candidate ID: CAND-098
+Name: Laura Smith
+Target Role: Data Engineer
+Total Experience: 4 years
+Email: laura.smith98@example.com
+
+SUMMARY
+Data Engineer with 4 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Apache Spark, ETL, Snowflake, Kafka, Python, PostgreSQL, Airflow, SQL, Redshift, AWS
+
+EXPERIENCE
+- Data Engineer at CloudCart Inc (3.0 years)
+  Built and maintained features using PostgreSQL, ETL, SQL; collaborated with cross-functional teams in an agile environment.
+- Data Engineer at ZenithSoft (1.0 years)
+  Built and maintained features using Apache Spark, PostgreSQL, Kafka; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+None

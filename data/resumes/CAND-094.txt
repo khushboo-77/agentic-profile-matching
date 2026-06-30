@@ -1,0 +1,21 @@
+Candidate ID: CAND-094
+Name: John Williams
+Target Role: Backend Engineer
+Total Experience: 2 years
+Email: john.williams94@example.com
+
+SUMMARY
+Backend Engineer with 2 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Docker, Python, Flask, Git, FastAPI, REST APIs, SQL, GraphQL, PyTest, Redis, Django
+
+EXPERIENCE
+- Backend Engineer at Stratus Works (2.0 years)
+  Built and maintained features using Docker, FastAPI, Git; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+MCA, Anna University
+
+CERTIFICATIONS
+None

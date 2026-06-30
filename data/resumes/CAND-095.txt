@@ -1,0 +1,25 @@
+Candidate ID: CAND-095
+Name: Simran Singh
+Target Role: Full Stack Engineer
+Total Experience: 6 years
+Email: simran.singh95@example.com
+
+SUMMARY
+Full Stack Engineer with 6 years of experience building B2B platform applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+REST APIs, MySQL, GraphQL, Docker, JavaScript, React, Git, Node.js, Redux
+
+EXPERIENCE
+- Full Stack Engineer at Ironwood Systems (2.0 years)
+  Built and maintained features using REST APIs, MySQL, Redux; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Crestline Labs (2.0 years)
+  Built and maintained features using JavaScript, Docker, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Quantum Byte (2.0 years)
+  Built and maintained features using REST APIs, Git, JavaScript; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+None

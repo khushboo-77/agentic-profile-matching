@@ -1,0 +1,23 @@
+Candidate ID: CAND-065
+Name: Ananya Reddy
+Target Role: Backend Engineer
+Total Experience: 4 years
+Email: ananya.reddy65@example.com
+
+SUMMARY
+Backend Engineer with 4 years of experience building healthtech applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Spring Boot, Java, Kubernetes, Git, MySQL, REST APIs, Kafka, SQL, JUnit, PostgreSQL, Docker
+
+EXPERIENCE
+- Backend Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using Kubernetes, Kafka, Docker; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Ironwood Systems (2.0 years)
+  Built and maintained features using Spring Boot, Kafka, SQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

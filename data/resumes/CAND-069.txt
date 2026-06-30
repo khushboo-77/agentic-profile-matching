@@ -1,0 +1,25 @@
+Candidate ID: CAND-069
+Name: Gaurav Agarwal
+Target Role: Full Stack Engineer
+Total Experience: 7 years
+Email: gaurav.agarwal69@example.com
+
+SUMMARY
+Full Stack Engineer with 7 years of experience building B2B platform applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+REST APIs, Redux, JavaScript, Node.js, Tailwind CSS, Git, Cypress, React
+
+EXPERIENCE
+- Full Stack Engineer at Meridian Tech (2.0 years)
+  Built and maintained features using React, Cypress, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Northwind Digital (2.0 years)
+  Built and maintained features using React, Redux, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Ironwood Systems (3.0 years)
+  Built and maintained features using Cypress, Node.js, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay
+
+CERTIFICATIONS
+None

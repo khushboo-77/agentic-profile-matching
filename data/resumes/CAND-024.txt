@@ -1,0 +1,23 @@
+Candidate ID: CAND-024
+Name: Vikram Bose
+Target Role: Frontend Engineer
+Total Experience: 5 years
+Email: vikram.bose24@example.com
+
+SUMMARY
+Frontend Engineer with 5 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Git, React, Next.js, TypeScript, HTML, Redux, Figma, Webpack, CSS, Vue.js, Jest, JavaScript
+
+EXPERIENCE
+- Frontend Engineer at Orbit Labs (3.0 years)
+  Built and maintained features using Jest, React, Next.js; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Northwind Digital (2.0 years)
+  Built and maintained features using TypeScript, Next.js, CSS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Information Technology, BITS Pilani
+
+CERTIFICATIONS
+Oracle Certified Professional, Java SE

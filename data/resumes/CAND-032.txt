@@ -1,0 +1,23 @@
+Candidate ID: CAND-032
+Name: Ananya Singh
+Target Role: Full Stack Engineer
+Total Experience: 4 years
+Email: ananya.singh32@example.com
+
+SUMMARY
+Full Stack Engineer with 4 years of experience building logistics applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Jest, React, Cypress, REST APIs, Docker, PostgreSQL, Git, MySQL, Node.js, Tailwind CSS, JavaScript
+
+EXPERIENCE
+- Full Stack Engineer at Pinnacle Softech (2.0 years)
+  Built and maintained features using MySQL, Docker, Node.js; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at ZenithSoft (2.0 years)
+  Built and maintained features using Cypress, React, MySQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

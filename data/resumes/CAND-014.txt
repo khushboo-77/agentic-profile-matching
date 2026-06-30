@@ -1,0 +1,23 @@
+Candidate ID: CAND-014
+Name: Karan Bhatt
+Target Role: Full Stack Engineer
+Total Experience: 4 years
+Email: karan.bhatt14@example.com
+
+SUMMARY
+Full Stack Engineer with 4 years of experience building edtech applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Node.js, Jest, JavaScript, Cypress, Redux, Docker, React, Git, REST APIs, Tailwind CSS
+
+EXPERIENCE
+- Full Stack Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using Redux, REST APIs, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Skyline Apps (2.0 years)
+  Built and maintained features using React, Docker, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+None

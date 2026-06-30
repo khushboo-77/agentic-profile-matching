@@ -1,0 +1,21 @@
+Candidate ID: CAND-063
+Name: Ananya Brown
+Target Role: Backend Engineer
+Total Experience: 2 years
+Email: ananya.brown63@example.com
+
+SUMMARY
+Results-driven Backend Engineer with 2 years of professional experience delivering scalable B2B platform systems for high-growth product teams.
+
+SKILLS
+Python, AWS, PyTest, REST APIs, Git, SQL, Django, Kubernetes, Celery
+
+EXPERIENCE
+- Backend Engineer at Pinnacle Softech (2.0 years)
+  Built and maintained features using REST APIs, Git, Kubernetes; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

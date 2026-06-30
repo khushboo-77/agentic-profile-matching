@@ -1,0 +1,25 @@
+Candidate ID: CAND-022
+Name: Sahil Bose
+Target Role: Full Stack Engineer
+Total Experience: 7 years
+Email: sahil.bose22@example.com
+
+SUMMARY
+Results-driven Full Stack Engineer with 7 years of professional experience delivering scalable fintech systems for high-growth product teams.
+
+SKILLS
+React, Node.js, REST APIs, AWS, JavaScript, Git, Jest, Cypress, Kubernetes, GraphQL
+
+EXPERIENCE
+- Full Stack Engineer at Pinnacle Softech (2.0 years)
+  Built and maintained features using AWS, GraphQL, Cypress; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Northwind Digital (2.0 years)
+  Built and maintained features using JavaScript, Kubernetes, GraphQL; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Skyline Apps (3.0 years)
+  Built and maintained features using Node.js, AWS, JavaScript; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Computer Science, Delhi University
+
+CERTIFICATIONS
+None

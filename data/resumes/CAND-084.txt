@@ -1,0 +1,25 @@
+Candidate ID: CAND-084
+Name: Michael Nair
+Target Role: Full Stack Engineer
+Total Experience: 7 years
+Email: michael.nair84@example.com
+
+SUMMARY
+Full Stack Engineer with 7 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Node.js, Redux, REST APIs, Cypress, Git, JavaScript, MongoDB, React, GraphQL, Docker, Next.js
+
+EXPERIENCE
+- Full Stack Engineer at Riverbed Tech (2.0 years)
+  Built and maintained features using MongoDB, Redux, Node.js; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at BrightPath IT (2.0 years)
+  Built and maintained features using Redux, Git, Cypress; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Bluepeak Systems (3.0 years)
+  Built and maintained features using GraphQL, Next.js, Docker; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Software Engineering, Manipal Institute of Technology
+
+CERTIFICATIONS
+None

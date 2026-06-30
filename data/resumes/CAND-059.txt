@@ -1,0 +1,25 @@
+Candidate ID: CAND-059
+Name: Simran Nair
+Target Role: DevOps Engineer
+Total Experience: 7 years
+Email: simran.nair59@example.com
+
+SUMMARY
+Experienced DevOps Engineer (7 years) specializing in B2B platform, with a track record of leading features from design through to production.
+
+SKILLS
+GCP, Ansible, Grafana, Azure, Terraform, Jenkins, Bash, AWS, Docker, Kubernetes, CI/CD, Python
+
+EXPERIENCE
+- DevOps Engineer at Ironwood Systems (3.0 years)
+  Built and maintained features using AWS, Terraform, Python; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Northwind Digital (2.0 years)
+  Built and maintained features using GCP, Ansible, Bash; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Quantum Byte (2.0 years)
+  Built and maintained features using Docker, AWS, Azure; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Computer Science, Delhi University
+
+CERTIFICATIONS
+None

@@ -1,0 +1,27 @@
+Candidate ID: CAND-079
+Name: Nikhil Sharma
+Target Role: Full Stack Engineer
+Total Experience: 10 years
+Email: nikhil.sharma79@example.com
+
+SUMMARY
+Full Stack Engineer with 10 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Docker, Git, JavaScript, React, Node.js, CI/CD, Express.js, PostgreSQL, MongoDB, Tailwind CSS, REST APIs, Redux
+
+EXPERIENCE
+- Full Stack Engineer at Lumen Software (2.0 years)
+  Built and maintained features using Docker, REST APIs, Node.js; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using PostgreSQL, Redux, React; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at BrightPath IT (3.0 years)
+  Built and maintained features using CI/CD, MongoDB, Express.js; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at BrightPath IT (3.0 years)
+  Built and maintained features using Express.js, JavaScript, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Computer Engineering, Pune University
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

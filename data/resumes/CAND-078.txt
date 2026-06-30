@@ -1,0 +1,21 @@
+Candidate ID: CAND-078
+Name: James Verma
+Target Role: DevOps Engineer
+Total Experience: 1 years
+Email: james.verma78@example.com
+
+SUMMARY
+DevOps Engineer with 1 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Ansible, Kubernetes, CI/CD, Azure, Grafana, AWS, Terraform, Linux, GCP, Jenkins, Docker
+
+EXPERIENCE
+- DevOps Engineer at Ironwood Systems (1.0 years)
+  Built and maintained features using Ansible, Kubernetes, Grafana; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+MCA, Anna University
+
+CERTIFICATIONS
+None

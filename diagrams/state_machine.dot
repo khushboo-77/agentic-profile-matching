@@ -1,0 +1,45 @@
+digraph AgenticProfileMatching {
+    rankdir=TB;
+    bgcolor="white";
+    node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.2,0.12"];
+    edge [fontname="Helvetica", fontsize=10, color="#555555"];
+
+    START [shape=circle, style=filled, fillcolor="#2e7d32", fontcolor=white, width=0.6, label="START"];
+    END   [shape=circle, style=filled, fillcolor="#b71c1c", fontcolor=white, width=0.6, label="END"];
+
+    parse_jd               [label="parse_jd", fillcolor="#e3f2fd"];
+    extract_requirements   [label="extract_requirements\n(must-have vs nice-to-have)", fillcolor="#e3f2fd"];
+    search_resumes         [label="search_resumes\nROUND 1: initial screen\n(RAG, top 10 from 100)", fillcolor="#fff3e0"];
+    rank_candidates        [label="rank_candidates\nROUND 2: deep analysis\n(score, strengths/gaps)", fillcolor="#fff3e0"];
+    generate_report        [label="generate_report\nROUND 3: final recommendation\n(hire/no-hire + explainability)", fillcolor="#fff3e0"];
+    human_feedback          [label="human_feedback\n(interrupt: wait for recruiter)", shape=hexagon, fillcolor="#f3e5f5", width=2.2];
+
+    refine_requirements     [label="refine_requirements\n(iterative refinement)", fillcolor="#e8f5e9"];
+    compare                 [label="compare\n(head-to-head)", fillcolor="#e8f5e9"];
+    explain                 [label="explain\n(\"why did X beat Y?\")", fillcolor="#e8f5e9"];
+    interview                [label="interview\n(screening questions)", fillcolor="#e8f5e9"];
+    new_search                [label="new_search\n(fresh NL query)", fillcolor="#e8f5e9"];
+
+    START -> parse_jd;
+    parse_jd -> extract_requirements;
+    extract_requirements -> search_resumes;
+    search_resumes -> rank_candidates;
+    rank_candidates -> generate_report;
+    generate_report -> human_feedback;
+
+    human_feedback -> refine_requirements [label="refine", style=dashed, color="#6a1b9a"];
+    human_feedback -> compare              [label="compare", style=dashed, color="#6a1b9a"];
+    human_feedback -> explain              [label="explain", style=dashed, color="#6a1b9a"];
+    human_feedback -> interview             [label="interview", style=dashed, color="#6a1b9a"];
+    human_feedback -> new_search             [label="new_search", style=dashed, color="#6a1b9a"];
+    human_feedback -> END                    [label="end", style=dashed, color="#b71c1c"];
+
+    refine_requirements -> rank_candidates [label="re-rank", color="#2e7d32"];
+    new_search -> extract_requirements        [label="re-derive\nrequirements", color="#2e7d32"];
+
+    compare -> human_feedback   [color="#1565c0"];
+    explain -> human_feedback   [color="#1565c0"];
+    interview -> human_feedback [color="#1565c0"];
+
+    { rank=same; compare; explain; interview; }
+}

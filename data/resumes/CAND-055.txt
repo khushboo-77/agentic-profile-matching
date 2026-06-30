@@ -1,0 +1,23 @@
+Candidate ID: CAND-055
+Name: Neha Menon
+Target Role: Full Stack Engineer
+Total Experience: 5 years
+Email: neha.menon55@example.com
+
+SUMMARY
+Full Stack Engineer with 5 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Redux, Git, MySQL, Next.js, GraphQL, React, Express.js, JavaScript, Node.js, REST APIs, MongoDB, CI/CD
+
+EXPERIENCE
+- Full Stack Engineer at Skyline Apps (3.0 years)
+  Built and maintained features using GraphQL, MySQL, MongoDB; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Riverbed Tech (2.0 years)
+  Built and maintained features using React, Node.js, Next.js; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Information Technology, BITS Pilani
+
+CERTIFICATIONS
+None

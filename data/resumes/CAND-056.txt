@@ -1,0 +1,23 @@
+Candidate ID: CAND-056
+Name: Kavya Anderson
+Target Role: Backend Engineer
+Total Experience: 5 years
+Email: kavya.anderson56@example.com
+
+SUMMARY
+Experienced Backend Engineer (5 years) specializing in B2B platform, with a track record of leading features from design through to production.
+
+SKILLS
+Celery, Python, PyTest, Git, Kubernetes, SQL, AWS, Redis, Django, REST APIs
+
+EXPERIENCE
+- Backend Engineer at Skyline Apps (2.0 years)
+  Built and maintained features using Django, SQL, PyTest; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at CloudCart Inc (3.0 years)
+  Built and maintained features using Django, PyTest, REST APIs; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Computer Engineering, Pune University
+
+CERTIFICATIONS
+None

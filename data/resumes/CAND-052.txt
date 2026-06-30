@@ -1,0 +1,27 @@
+Candidate ID: CAND-052
+Name: John Reddy
+Target Role: Backend Engineer
+Total Experience: 8 years
+Email: john.reddy52@example.com
+
+SUMMARY
+Experienced Backend Engineer (8 years) specializing in marketplace, with a track record of leading features from design through to production.
+
+SKILLS
+SQL, Git, GraphQL, Python, Flask, Django, PostgreSQL, AWS, Celery, REST APIs
+
+EXPERIENCE
+- Backend Engineer at Northwind Digital (1.0 years)
+  Built and maintained features using Celery, AWS, Flask; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Northwind Digital (1.0 years)
+  Built and maintained features using SQL, Python, Flask; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Skyline Apps (4.0 years)
+  Built and maintained features using Django, SQL, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Helix Innovations (2.0 years)
+  Built and maintained features using Flask, Git, Django; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Computer Engineering, Pune University
+
+CERTIFICATIONS
+None

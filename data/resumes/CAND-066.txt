@@ -1,0 +1,21 @@
+Candidate ID: CAND-066
+Name: Siddharth Clark
+Target Role: Mobile Engineer
+Total Experience: 0 years
+Email: siddharth.clark66@example.com
+
+SUMMARY
+Experienced Mobile Engineer (0 years) specializing in SaaS, with a track record of leading features from design through to production.
+
+SKILLS
+Redux, REST APIs, React Native, iOS, Android, Git, JavaScript, Kotlin, Swift, TypeScript
+
+EXPERIENCE
+- Mobile Engineer at Skyline Apps (0.5 years)
+  Built and maintained features using Android, React Native, Redux; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

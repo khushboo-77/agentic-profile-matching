@@ -1,0 +1,23 @@
+Candidate ID: CAND-075
+Name: Olivia Singh
+Target Role: Frontend Engineer
+Total Experience: 4 years
+Email: olivia.singh75@example.com
+
+SUMMARY
+Frontend Engineer with 4 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Next.js, Git, Jest, Redux, React, Tailwind CSS, HTML, Webpack, CSS, Cypress, Vue.js, JavaScript
+
+EXPERIENCE
+- Frontend Engineer at Crestline Labs (1.0 years)
+  Built and maintained features using Jest, Redux, Tailwind CSS; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Ironwood Systems (3.0 years)
+  Built and maintained features using Redux, HTML, Cypress; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Computer Science, Delhi University
+
+CERTIFICATIONS
+None

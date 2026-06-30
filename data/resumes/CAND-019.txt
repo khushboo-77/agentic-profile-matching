@@ -1,0 +1,21 @@
+Candidate ID: CAND-019
+Name: Laura Khanna
+Target Role: Frontend Engineer
+Total Experience: 1 years
+Email: laura.khanna19@example.com
+
+SUMMARY
+Results-driven Frontend Engineer with 1 years of professional experience delivering scalable fintech systems for high-growth product teams.
+
+SKILLS
+Tailwind CSS, HTML, Next.js, JavaScript, Git, TypeScript, Redux, Cypress, CSS, React
+
+EXPERIENCE
+- Frontend Engineer at Apex Digital Co (1.0 years)
+  Built and maintained features using Cypress, Git, TypeScript; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

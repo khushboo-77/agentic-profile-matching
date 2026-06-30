@@ -1,0 +1,27 @@
+Candidate ID: CAND-086
+Name: Rahul Lewis
+Target Role: Backend Engineer
+Total Experience: 12 years
+Email: rahul.lewis86@example.com
+
+SUMMARY
+Results-driven Backend Engineer with 12 years of professional experience delivering scalable healthtech systems for high-growth product teams.
+
+SKILLS
+REST APIs, Git, Java, Jenkins, JUnit, Spring Boot, SQL, Kafka, Hibernate
+
+EXPERIENCE
+- Backend Engineer at BrightPath IT (3.0 years)
+  Built and maintained features using JUnit, Git, Hibernate; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at ZenithSoft (4.0 years)
+  Built and maintained features using Git, Java, Kafka; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Coral Systems (3.0 years)
+  Built and maintained features using Spring Boot, Jenkins, Kafka; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at TechNova Solutions (2.0 years)
+  Built and maintained features using Git, JUnit, Spring Boot; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in CSE, IIT Delhi
+
+CERTIFICATIONS
+None

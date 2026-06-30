@@ -1,0 +1,25 @@
+Candidate ID: CAND-015
+Name: Michael Bose
+Target Role: Full Stack Engineer
+Total Experience: 6 years
+Email: michael.bose15@example.com
+
+SUMMARY
+Full Stack Engineer with 6 years of experience building SaaS applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Express.js, Git, Cypress, REST APIs, Node.js, Tailwind CSS, JavaScript, React, Docker
+
+EXPERIENCE
+- Full Stack Engineer at ZenithSoft (2.0 years)
+  Built and maintained features using Node.js, Tailwind CSS, Express.js; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Meridian Tech (2.0 years)
+  Built and maintained features using REST APIs, Node.js, Git; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Apex Digital Co (2.0 years)
+  Built and maintained features using REST APIs, Cypress, Express.js; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay
+
+CERTIFICATIONS
+Oracle Certified Professional, Java SE

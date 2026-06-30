@@ -1,0 +1,27 @@
+Candidate ID: CAND-074
+Name: Swati Chatterjee
+Target Role: Data Engineer
+Total Experience: 12 years
+Email: swati.chatterjee74@example.com
+
+SUMMARY
+Experienced Data Engineer (12 years) specializing in healthtech, with a track record of leading features from design through to production.
+
+SKILLS
+Apache Spark, ETL, Redshift, Python, Pandas, Docker, Airflow, Kafka, PostgreSQL, Snowflake, SQL, AWS
+
+EXPERIENCE
+- Data Engineer at BrightPath IT (3.0 years)
+  Built and maintained features using Python, Docker, Pandas; collaborated with cross-functional teams in an agile environment.
+- Data Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using Apache Spark, Python, SQL; collaborated with cross-functional teams in an agile environment.
+- Data Engineer at Ironwood Systems (3.0 years)
+  Built and maintained features using AWS, ETL, Kafka; collaborated with cross-functional teams in an agile environment.
+- Data Engineer at Crestline Labs (4.0 years)
+  Built and maintained features using Python, Snowflake, AWS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Computer Engineering, Pune University
+
+CERTIFICATIONS
+None

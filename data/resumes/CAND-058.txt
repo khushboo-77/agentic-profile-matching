@@ -1,0 +1,27 @@
+Candidate ID: CAND-058
+Name: Raj Verma
+Target Role: DevOps Engineer
+Total Experience: 8 years
+Email: raj.verma58@example.com
+
+SUMMARY
+DevOps Engineer with 8 years of experience building B2B platform applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Jenkins, AWS, Kubernetes, CI/CD, Grafana, Docker, Ansible, Terraform
+
+EXPERIENCE
+- DevOps Engineer at Crestline Labs (2.0 years)
+  Built and maintained features using Jenkins, AWS, CI/CD; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Helix Innovations (2.0 years)
+  Built and maintained features using Ansible, CI/CD, Terraform; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Coral Systems (2.0 years)
+  Built and maintained features using CI/CD, Kubernetes, Grafana; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Helix Innovations (2.0 years)
+  Built and maintained features using Kubernetes, Terraform, Docker; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

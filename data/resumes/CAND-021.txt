@@ -1,0 +1,27 @@
+Candidate ID: CAND-021
+Name: Riya Bhatt
+Target Role: Mobile Engineer
+Total Experience: 8 years
+Email: riya.bhatt21@example.com
+
+SUMMARY
+Mobile Engineer with 8 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+iOS, React Native, Redux, Firebase, Kotlin, TypeScript, Swift, REST APIs, Git, JavaScript, Android
+
+EXPERIENCE
+- Mobile Engineer at Skyline Apps (2.0 years)
+  Built and maintained features using Git, iOS, Android; collaborated with cross-functional teams in an agile environment.
+- Mobile Engineer at Northwind Digital (1.0 years)
+  Built and maintained features using Firebase, React Native, Android; collaborated with cross-functional teams in an agile environment.
+- Mobile Engineer at Pinnacle Softech (2.0 years)
+  Built and maintained features using Swift, REST APIs, Git; collaborated with cross-functional teams in an agile environment.
+- Mobile Engineer at Skyline Apps (3.0 years)
+  Built and maintained features using Firebase, REST APIs, JavaScript; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in CSE, IIT Delhi
+
+CERTIFICATIONS
+None

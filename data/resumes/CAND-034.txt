@@ -1,0 +1,25 @@
+Candidate ID: CAND-034
+Name: Emily Taylor
+Target Role: Backend Engineer
+Total Experience: 7 years
+Email: emily.taylor34@example.com
+
+SUMMARY
+Backend Engineer with 7 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+SQL, MySQL, PostgreSQL, Microservices, Spring Boot, REST APIs, Git, Java, Kubernetes
+
+EXPERIENCE
+- Backend Engineer at Quantum Byte (3.0 years)
+  Built and maintained features using PostgreSQL, Spring Boot, Git; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Crestline Labs (1.0 years)
+  Built and maintained features using Java, Spring Boot, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Riverbed Tech (3.0 years)
+  Built and maintained features using REST APIs, MySQL, Microservices; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Information Technology, BITS Pilani
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

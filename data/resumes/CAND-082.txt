@@ -1,0 +1,21 @@
+Candidate ID: CAND-082
+Name: Yash Anderson
+Target Role: Frontend Engineer
+Total Experience: 1 years
+Email: yash.anderson82@example.com
+
+SUMMARY
+Frontend Engineer with 1 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Next.js, Tailwind CSS, Git, Webpack, CSS, React, Redux, HTML, JavaScript, Jest
+
+EXPERIENCE
+- Frontend Engineer at Skyline Apps (1.0 years)
+  Built and maintained features using Redux, Git, CSS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

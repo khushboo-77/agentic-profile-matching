@@ -1,0 +1,25 @@
+Candidate ID: CAND-087
+Name: Vivek Bose
+Target Role: Backend Engineer
+Total Experience: 6 years
+Email: vivek.bose87@example.com
+
+SUMMARY
+Experienced Backend Engineer (6 years) specializing in SaaS, with a track record of leading features from design through to production.
+
+SKILLS
+JUnit, SQL, MySQL, AWS, Microservices, Java, Jenkins, REST APIs, Spring Boot, Docker, Git, Kubernetes
+
+EXPERIENCE
+- Backend Engineer at Vertex Software (2.0 years)
+  Built and maintained features using Jenkins, MySQL, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Lumen Software (2.0 years)
+  Built and maintained features using Git, Spring Boot, MySQL; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at BrightPath IT (2.0 years)
+  Built and maintained features using Spring Boot, MySQL, REST APIs; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

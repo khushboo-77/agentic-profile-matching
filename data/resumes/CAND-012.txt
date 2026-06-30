@@ -1,0 +1,21 @@
+Candidate ID: CAND-012
+Name: Lakshmi Khanna
+Target Role: Backend Engineer
+Total Experience: 2 years
+Email: lakshmi.khanna12@example.com
+
+SUMMARY
+Results-driven Backend Engineer with 2 years of professional experience delivering scalable SaaS systems for high-growth product teams.
+
+SKILLS
+SQL, REST APIs, Git, Redis, AWS, Celery, Django, Flask, Python
+
+EXPERIENCE
+- Backend Engineer at BrightPath IT (2.0 years)
+  Built and maintained features using Git, Python, Redis; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay
+
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate

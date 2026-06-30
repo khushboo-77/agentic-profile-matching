@@ -1,0 +1,39 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	parse_jd(parse_jd)
+	extract_requirements(extract_requirements)
+	search_resumes(search_resumes)
+	rank_candidates(rank_candidates)
+	generate_report(generate_report)
+	human_feedback(human_feedback)
+	refine_requirements(refine_requirements)
+	compare(compare)
+	explain(explain)
+	interview(interview)
+	new_search(new_search)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> parse_jd;
+	compare --> human_feedback;
+	explain --> human_feedback;
+	extract_requirements --> search_resumes;
+	generate_report --> human_feedback;
+	human_feedback -. &nbsp;end&nbsp; .-> __end__;
+	human_feedback -.-> compare;
+	human_feedback -.-> explain;
+	human_feedback -.-> interview;
+	human_feedback -.-> new_search;
+	human_feedback -. &nbsp;refine&nbsp; .-> refine_requirements;
+	interview --> human_feedback;
+	new_search --> extract_requirements;
+	parse_jd --> extract_requirements;
+	rank_candidates --> generate_report;
+	refine_requirements --> rank_candidates;
+	search_resumes --> rank_candidates;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

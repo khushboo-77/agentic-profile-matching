@@ -1,0 +1,23 @@
+Candidate ID: CAND-044
+Name: Lakshmi Bose
+Target Role: Full Stack Engineer
+Total Experience: 5 years
+Email: lakshmi.bose44@example.com
+
+SUMMARY
+Results-driven Full Stack Engineer with 5 years of professional experience delivering scalable healthtech systems for high-growth product teams.
+
+SKILLS
+REST APIs, React, Next.js, MongoDB, CI/CD, Express.js, Git, MySQL, AWS, Node.js, JavaScript
+
+EXPERIENCE
+- Full Stack Engineer at Vertex Software (2.0 years)
+  Built and maintained features using Node.js, Next.js, React; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Pinnacle Softech (3.0 years)
+  Built and maintained features using Next.js, MySQL, Node.js; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Sc in Software Engineering, Manipal Institute of Technology
+
+CERTIFICATIONS
+None

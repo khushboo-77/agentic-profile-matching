@@ -1,0 +1,25 @@
+Candidate ID: CAND-062
+Name: Daniel Moore
+Target Role: Backend Engineer
+Total Experience: 7 years
+Email: daniel.moore62@example.com
+
+SUMMARY
+Experienced Backend Engineer (7 years) specializing in e-commerce, with a track record of leading features from design through to production.
+
+SKILLS
+REST APIs, Spring Boot, Hibernate, Kubernetes, Git, Java, JUnit, SQL
+
+EXPERIENCE
+- Backend Engineer at Stratus Works (2.0 years)
+  Built and maintained features using Java, Kubernetes, Spring Boot; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Orbit Labs (2.0 years)
+  Built and maintained features using JUnit, Java, Spring Boot; collaborated with cross-functional teams in an agile environment.
+- Backend Engineer at Northwind Digital (3.0 years)
+  Built and maintained features using JUnit, Git, SQL; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in CSE, IIT Delhi
+
+CERTIFICATIONS
+None

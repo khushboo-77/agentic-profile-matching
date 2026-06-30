@@ -1,0 +1,25 @@
+Candidate ID: CAND-077
+Name: Trisha Smith
+Target Role: Full Stack Engineer
+Total Experience: 6 years
+Email: trisha.smith77@example.com
+
+SUMMARY
+Full Stack Engineer with 6 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+Redis, Django, MySQL, Python, REST APIs, TypeScript, PyTest, Docker, Git, Celery, AWS, React
+
+EXPERIENCE
+- Full Stack Engineer at Stratus Works (2.0 years)
+  Built and maintained features using PyTest, Django, TypeScript; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Meridian Tech (1.0 years)
+  Built and maintained features using PyTest, Docker, Celery; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Pinnacle Softech (3.0 years)
+  Built and maintained features using Python, React, REST APIs; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Information Technology, BITS Pilani
+
+CERTIFICATIONS
+None

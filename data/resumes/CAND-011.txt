@@ -1,0 +1,27 @@
+Candidate ID: CAND-011
+Name: Michael Reddy
+Target Role: Frontend Engineer
+Total Experience: 10 years
+Email: michael.reddy11@example.com
+
+SUMMARY
+Frontend Engineer with 10 years building and shipping production software. Strong believer in test-driven development and pragmatic architecture.
+
+SKILLS
+React, CSS, Jest, JavaScript, Git, Redux, TypeScript, HTML, Cypress
+
+EXPERIENCE
+- Frontend Engineer at Pinnacle Softech (2.0 years)
+  Built and maintained features using React, Cypress, Jest; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Pinnacle Softech (3.0 years)
+  Built and maintained features using Jest, Git, CSS; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at Bluepeak Systems (3.0 years)
+  Built and maintained features using HTML, TypeScript, Git; collaborated with cross-functional teams in an agile environment.
+- Frontend Engineer at CloudCart Inc (2.0 years)
+  Built and maintained features using React, CSS, Cypress; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Computer Science, NIT Trichy
+
+CERTIFICATIONS
+None

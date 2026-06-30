@@ -1,0 +1,27 @@
+Candidate ID: CAND-035
+Name: Daniel Johnson
+Target Role: DevOps Engineer
+Total Experience: 12 years
+Email: daniel.johnson35@example.com
+
+SUMMARY
+Experienced DevOps Engineer (12 years) specializing in fintech, with a track record of leading features from design through to production.
+
+SKILLS
+Azure, CI/CD, Bash, AWS, Kubernetes, Jenkins, Python, Ansible, Terraform, Grafana, Linux, Docker
+
+EXPERIENCE
+- DevOps Engineer at BrightPath IT (3.0 years)
+  Built and maintained features using Docker, Kubernetes, Python; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Crestline Labs (4.0 years)
+  Built and maintained features using CI/CD, Bash, Azure; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at BrightPath IT (2.0 years)
+  Built and maintained features using Azure, Kubernetes, Ansible; collaborated with cross-functional teams in an agile environment.
+- DevOps Engineer at Stratus Works (3.0 years)
+  Built and maintained features using CI/CD, Docker, AWS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+MCA, Anna University
+
+CERTIFICATIONS
+Oracle Certified Professional, Java SE

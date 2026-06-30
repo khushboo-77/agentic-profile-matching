@@ -1,0 +1,23 @@
+Candidate ID: CAND-031
+Name: Trisha Brown
+Target Role: Full Stack Engineer
+Total Experience: 4 years
+Email: trisha.brown31@example.com
+
+SUMMARY
+Experienced Full Stack Engineer (4 years) specializing in fintech, with a track record of leading features from design through to production.
+
+SKILLS
+Node.js, Git, Kubernetes, React, REST APIs, Next.js, JavaScript, AWS
+
+EXPERIENCE
+- Full Stack Engineer at Helix Innovations (2.0 years)
+  Built and maintained features using Git, JavaScript, Next.js; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Stratus Works (2.0 years)
+  Built and maintained features using Git, React, AWS; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+M.Tech in Computer Science, IIIT Hyderabad
+
+CERTIFICATIONS
+None

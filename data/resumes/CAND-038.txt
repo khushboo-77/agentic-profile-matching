@@ -1,0 +1,27 @@
+Candidate ID: CAND-038
+Name: Rohan Williams
+Target Role: Data Engineer
+Total Experience: 8 years
+Email: rohan.williams38@example.com
+
+SUMMARY
+Experienced Data Engineer (8 years) specializing in logistics, with a track record of leading features from design through to production.
+
+SKILLS
+Apache Spark, Kafka, Snowflake, PostgreSQL, Airflow, ETL, Python, Docker, Redshift, AWS, SQL, Pandas
+
+EXPERIENCE
+- Data Engineer at Ironwood Systems (2.0 years)
+  Built and maintained features using Redshift, AWS, Python; collaborated with cross-functional teams in an agile environment.
+- Data Engineer at Skyline Apps (2.0 years)
+  Built and maintained features using Kafka, Pandas, Redshift; collaborated with cross-functional teams in an agile environment.
+- Data Engineer at BrightPath IT (2.0 years)
+  Built and maintained features using Pandas, PostgreSQL, Python; collaborated with cross-functional teams in an agile environment.
+- Data Engineer at Meridian Tech (2.0 years)
+  Built and maintained features using Docker, PostgreSQL, Python; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

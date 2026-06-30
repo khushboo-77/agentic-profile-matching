@@ -1,0 +1,25 @@
+Candidate ID: CAND-049
+Name: Manish Verma
+Target Role: Full Stack Engineer
+Total Experience: 6 years
+Email: manish.verma49@example.com
+
+SUMMARY
+Full Stack Engineer with 6 years of experience building consumer social applications. Passionate about clean code, performance, and mentoring junior engineers.
+
+SKILLS
+Redux, React, Jest, Tailwind CSS, Next.js, REST APIs, CI/CD, JavaScript, Node.js, Git
+
+EXPERIENCE
+- Full Stack Engineer at Stratus Works (3.0 years)
+  Built and maintained features using CI/CD, Node.js, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Riverbed Tech (2.0 years)
+  Built and maintained features using Tailwind CSS, CI/CD, React; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at TechNova Solutions (1.0 years)
+  Built and maintained features using REST APIs, Tailwind CSS, Redux; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.Tech in Electronics & Computer Engineering, VIT Vellore
+
+CERTIFICATIONS
+None

@@ -1,0 +1,25 @@
+Candidate ID: CAND-060
+Name: Siddharth Menon
+Target Role: Full Stack Engineer
+Total Experience: 6 years
+Email: siddharth.menon60@example.com
+
+SUMMARY
+Results-driven Full Stack Engineer with 6 years of professional experience delivering scalable fintech systems for high-growth product teams.
+
+SKILLS
+PostgreSQL, JavaScript, TypeScript, Node.js, Redux, REST APIs, React, Docker, Jest, Express.js, Git
+
+EXPERIENCE
+- Full Stack Engineer at Meridian Tech (1.0 years)
+  Built and maintained features using JavaScript, React, REST APIs; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Crestline Labs (2.0 years)
+  Built and maintained features using REST APIs, Jest, Git; collaborated with cross-functional teams in an agile environment.
+- Full Stack Engineer at Pinnacle Softech (3.0 years)
+  Built and maintained features using TypeScript, Node.js, Jest; collaborated with cross-functional teams in an agile environment.
+
+EDUCATION
+B.E. in Computer Engineering, Pune University
+
+CERTIFICATIONS
+None
